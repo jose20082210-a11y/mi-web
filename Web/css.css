@@ -1,0 +1,31 @@
+body{
+    background-color: #0F1115;
+    max-width: 750px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+h1{
+   font-family: "Arial Black";
+   color: #F1F5F9;
+   font-size: 36px;
+   text-transform: uppercase;
+   text-shadow: 0px 0px 12px #B91C1C;
+}
+h2{
+    color: #B91C1C;
+    font-family: "Trebuchet MS";
+    margin-top: 30px;
+}
+li a{
+    color: #E5E7EB;
+    text-decoration: none;
+}
+li a:hover{
+    color: #F87171;
+}
+li{
+    color: #F87171;
+}
+p{
+    color: #D1D5DB;
+}

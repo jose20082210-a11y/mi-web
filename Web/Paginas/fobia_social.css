@@ -1,0 +1,88 @@
+body{
+    background-color: #7f1d1d;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 20px;
+    font-family: "Trebuchet MS";
+    text-align: center;
+}
+h1{
+    font-family: "Arial Black";
+    color: #ff2a2a;
+    font-size: 38px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 0px 0px 20px #450a0a;
+    border-bottom: 3px solid #ff2a2a;
+    padding-bottom: 15px;
+    margin-bottom: 35px;
+}
+h2{
+    color: #fca5a5;
+    font-family: "Courier New";
+    text-transform: uppercase;
+    font-size: 21px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+img{
+    width: 240px;
+    display: block;
+    margin: 0 auto 25px auto;
+    border: 2px solid #ff2a2a;
+}
+p{
+    color: #fee2e2;
+    line-height: 1.75;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+#Parrafo_principal{
+    background-color: #450a0a;
+    border: #ff2a2a;
+    box-shadow: 0px 0px 55px #991b1b;
+    padding: 40px 35px;
+    margin-top: 20px;
+}
+#final{
+    margin-top: 35px;
+}
+.Rechazo{
+    display: inline-block;
+    background-color: #FF2A2A;
+    color: #450A0A;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 14px 28px;
+    margin-bottom: 15px;
+    border: 2px solid #FEE2E2;
+}
+.Rechazo:hover {
+    background-color: #fca5a5;
+    color: #FF2A2A;
+    border-color:#FF2A2A ;
+}
+h3 a{
+    color: #fca5a5;
+    text-decoration: none;
+    font-size: 16px;
+    border-bottom: 1px solid #fca5a5;
+    padding-bottom: 3px;
+}
+h3 a:hover {
+    color: #ff2a2a;
+    border-color: #FF2A2A;
+}
+@media(max-width: 600px){
+    body{
+        margin: 25px auto;
+    }
+    h1{
+        font-size: 26px;
+    }
+    #Parrafo_principal{
+        padding: 25px 15px;
+    }
+}
